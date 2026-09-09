@@ -2,10 +2,9 @@
 
 Full-Stack Developer from Hyderabad.
 
-🚀 Building scalable web applications with a focus on backend development, APIs, databases, and problem solving.
+Android (Kotlin) , ReactJS, NodeJS, ExpressJS.
 
-## 🔧 What I'm working on
-- Dawn Food Backend (Food Ordering System)
+🚀 Building scalable web applications with a focus on backend development, APIs, databases, and problem solving.
 
 ## 🛠 Tech Stack
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
